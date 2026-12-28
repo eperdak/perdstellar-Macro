@@ -13,14 +13,12 @@ This project is a fork of [maxstellar Biome Macro](https://github.com/purestelle
 - Auto-updates
 
 ## Installation
-- Go to [latest release](https://github.com/eperdak/perdstellar-Macro/releases/latest) and download the `perdstellar-Macro-v1.3.1-hotfix.zip`! You can also just click [here](https://github.com/eperdak/perdstellar-Macro/releases/download/v1.3.1-hotfix/perdstellar-Macro-v1.3.1-hotfix.zip) to download the latest release automatically.
+- Go to [latest release](https://github.com/eperdak/perdstellar-Macro/releases/latest) and download the `perdstellar-Macro.exe`! You can also just click [here](https://github.com/eperdak/perdstellar-Macro/releases/download/v1.5/perdstellar-Macro.exe) to download the latest release automatically.
 - Extract the ZIP archive to a folder of your choice.
-- Run `START_MACRO.bat` to launch the macro.
+- Run `perdstellar-Macro.exe` to launch the macro.
 
 ## Common Issues
-### 'Dependencies not found' error.
-- Reinstall the latest release, make sure to extract the ZIP archive correctly(with `macro_python_dependencies` folder inside).
 ### No biomes are sending.
-- Check your webhook, make sure you copied your webhook right. Still no biomes? - Relaunch the macro, relaunch the Roblox itself.
+- Check your webhook, make sure you copied your webhook right. Still no biomes? - Relaunch the macro, relaunch the Roblox itself. Make sure you running the macro ONLY after running the Roblox!
 
 Enjoy!
