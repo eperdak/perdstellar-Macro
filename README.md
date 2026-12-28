@@ -14,7 +14,7 @@ This project is a fork of [maxstellar Biome Macro](https://github.com/purestelle
 
 ## Installation
 - Go to [latest release](https://github.com/eperdak/perdstellar-Macro/releases/latest) and download the `perdstellar-Macro.exe`! You can also just click [here](https://github.com/eperdak/perdstellar-Macro/releases/download/v1.5/perdstellar-Macro.exe) to download the latest release automatically.
-- Extract the ZIP archive to a folder of your choice.
+- Move the macro to a folder of your choice.
 - Run `perdstellar-Macro.exe` to launch the macro.
 
 ## Common Issues

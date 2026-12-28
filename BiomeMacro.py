@@ -1220,12 +1220,14 @@ class BiomeTracker:
             "SINGULARITY": {"color": "0x0A1A3D", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/SINGULARITY.png"},
             "LOST FOREST": {"color": "0x1a6942", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/LOST%20FOREST.png"},
             "RADIANT FOREST": {"color": "0x9b59b6", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/RAIDANT%20FOREST.png"},
+
             # XMAS
-            "AURORA": {"color": "0x2abfae", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/AURORA.png"},
+            "AURORA": {"color": "0x2abfae", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/AURORA.png"}
             
             # Halloween (using it next year)
             # "PUMPKIN MOON": {"color": "0xd55e09", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/PUMPKIN%20MOON.png"},
             # "GRAVEYARD": {"color": "0x2c2c2f", "thumbnail_url": r"https://raw.githubusercontent.com/eperdak/perdstellar-Macro/refs/heads/main/assets/Biomes/GRAVEYARD.png"}
+
         }
 
         return default_data
