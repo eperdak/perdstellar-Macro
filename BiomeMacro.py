@@ -2454,6 +2454,49 @@ class BiomeMacroApp:
             self._stop_global_hotkeys()
 
 
+def show_migration_notice(root):
+    """Keep this notice self-contained for clients that download just this file."""
+    window = customtkinter.CTkToplevel(root, fg_color="#202024")
+    window.title("perdstellar's Macro")
+    window.geometry("458x296")
+    window.resizable(False, False)
+    window.transient(root)
+    if os.path.isfile(_asset_path("icon.ico")):
+        window.after(250, lambda: window.iconbitmap(_asset_path("icon.ico")))
+
+    def label(text, size=14, color="#F6F5F7", bold=False):
+        widget = customtkinter.CTkLabel(
+            window, text=text, justify="left", anchor="w", text_color=color,
+            font=customtkinter.CTkFont("Segoe UI Semibold" if bold else "Segoe UI", size))
+        widget.pack(fill="x", padx=24, pady=(12, 0))
+
+    label("We've moved to EXE!", 22, bold=True)
+    label("The standalone Windows app includes a redesigned\ninterface and built-in updates. No Python required.")
+    label("Download perdstellar-Macro.exe and place it next to\nyour existing config.ini to keep your settings.", 14, "#FFADB0")
+    label("The Python version will no longer receive updates.\nYou can still use it by choosing Remind me later.", 13, "#C1BFC8")
+
+    def download():
+        if webbrowser.open("https://github.com/eperdak/perdstellar-Macro/releases/latest"):
+            window.destroy()
+        else:
+            ctypes.windll.user32.MessageBoxW(0, "Open github.com/eperdak/perdstellar-Macro/releases/latest",
+                                           "Could not open browser", 0)
+
+    footer = customtkinter.CTkFrame(window, fg_color="transparent")
+    footer.pack(side="bottom", fill="x", padx=24, pady=22)
+    for action, title, bg, hover, fg in (
+        (download, "Download EXE", "#FF777B", "#FF9194", "#280909"),
+        (window.destroy, "Remind me later", "#303036", "#404047", "#F6F5F7"),
+    ):
+        customtkinter.CTkButton(footer, text=title, command=action, width=198, height=42,
+                               fg_color=bg, hover_color=hover, text_color=fg,
+                               font=customtkinter.CTkFont("Segoe UI Semibold", 15)).pack(
+                                   side="left" if action == download else "right")
+    window.bind("<Escape>", lambda _: window.destroy())
+    window.grab_set()
+    root.wait_window(window)
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ['--self-test']:
         # Exercise the entry point itself without opening Tk or registering hotkeys.
@@ -2470,8 +2513,10 @@ if __name__ == "__main__":
     sys.excepthook = exception_handler
     app = None
     try:
+        customtkinter.set_appearance_mode("dark")
         app = BiomeMacroApp()
         app.root.after_idle(_signal_launcher_ready)
+        show_migration_notice(app.root)
         app.run()
     except KeyboardInterrupt:
         if app is not None:
