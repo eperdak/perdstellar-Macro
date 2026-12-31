@@ -9,11 +9,11 @@ This project is a fork of [maxstellar Biome Macro](https://github.com/purestelle
 
 ## Features
 - Improved biome detection without OCR
-- Anti-AFK System
-- Auto-updates
+- Auto-reconnect feature
+- Auto-update system
 
 ## Installation
-- Go to [latest release](https://github.com/eperdak/perdstellar-Macro/releases/latest) and download the `perdstellar-Macro.exe`! You can also just click [here](https://github.com/eperdak/perdstellar-Macro/releases/download/v1.5/perdstellar-Macro.exe) to download the latest release automatically.
+- Go to [latest release](https://github.com/eperdak/perdstellar-Macro/releases/latest) and download the `perdstellar-Macro.exe`! You can also just click [here](https://github.com/eperdak/perdstellar-Macro/releases/download/v1.6/perdstellar-Macro.exe) to download the latest release automatically.
 - Move the macro to a folder of your choice.
 - Run `perdstellar-Macro.exe` to launch the macro.
 
